@@ -501,6 +501,7 @@ function showMessage(type, title, text, timeout = 5000) {
 function hideMessage(message) {
 	message.classList.remove("show");
 	message.addEventListener("transitionend", () => message.remove());
+	setTimeout(() => message.remove(), 1000);
 }
 
 function hideAllMessages() {
